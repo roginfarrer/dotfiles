@@ -13,9 +13,16 @@ lint.linters_by_ft = {
 	php = { 'phpcs' },
 }
 
-Util.autocmd({ 'InsertLeave', 'TextChanged' }, {
+Util.autocmd({ 'BufReadPost', 'InsertLeave', 'TextChanged' }, {
 	group = 'lint',
 	callback = function(args)
-		lint.try_lint()
+		if args.event == 'BufReadPost' then
+			vim.schedule(function()
+				require('lint').try_lint()
+			end)
+			return
+		end
+
+		require('lint').try_lint()
 	end,
 })
