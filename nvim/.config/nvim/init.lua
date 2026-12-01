@@ -42,9 +42,9 @@ if vim.fn.has 'nvim-0.12.0' then
 end
 
 require 'util'
-require 'plugins'
 require 'config.options'
 require 'config.keymaps'
+require 'plugins'
 require 'config.autocmds'
 require 'config.commands'
 require 'config.filetype'
