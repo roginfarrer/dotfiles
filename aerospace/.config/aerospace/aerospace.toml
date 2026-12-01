@@ -72,12 +72,20 @@ key-mapping.preset = 'qwerty'
 on-focus-changed = 'move-mouse window-lazy-center'
 
 [[on-window-detected]]
+    if.app-id = 'com.superlogical.rex'
+    run = 'move-node-to-workspace 1'
+
+[[on-window-detected]]
     if.app-id = 'net.kovidgoyal.kitty'
     run = 'move-node-to-workspace 1'
 
 [[on-window-detected]]
     if.app-id = 'com.github.wez.wezterm'
     run = 'move-node-to-workspace 1'
+
+[[on-window-detected]]
+    if.app-id = 'com.pauldavis.crest'
+    run = 'move-node-to-workspace 2'
 
 [[on-window-detected]]
     if.app-id = 'company.thebrowser.Browser'
