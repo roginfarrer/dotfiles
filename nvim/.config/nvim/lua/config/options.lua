@@ -109,22 +109,22 @@ if vim.env.TERM_PROGRAM == 'WezTerm' and not vim.env.TMUX then
 	o.termsync = false
 end
 
-if os.getenv 'SSH_CLIENT' ~= nil or os.getenv 'SSH_TTY' ~= nil then
-	local function paste()
-		return {
-			vim.split(vim.fn.getreg '', '\n'),
-			vim.fn.getregtype '',
-		}
-	end
-	vim.g.clipboard = {
-		name = 'OSC 52',
-		copy = {
-			['+'] = require('vim.ui.clipboard.osc52').copy '+',
-			['*'] = require('vim.ui.clipboard.osc52').copy '*',
-		},
-		paste = {
-			['+'] = paste,
-			['*'] = paste,
-		},
+-- if os.getenv 'SSH_CLIENT' ~= nil or os.getenv 'SSH_TTY' ~= nil then
+local function paste()
+	return {
+		vim.split(vim.fn.getreg '', '\n'),
+		vim.fn.getregtype '',
 	}
 end
+vim.g.clipboard = {
+	name = 'OSC 52',
+	copy = {
+		['+'] = require('vim.ui.clipboard.osc52').copy '+',
+		['*'] = require('vim.ui.clipboard.osc52').copy '*',
+	},
+	paste = {
+		['+'] = paste,
+		['*'] = paste,
+	},
+}
+-- end
