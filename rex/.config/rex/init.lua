@@ -1,4 +1,4 @@
-local amber = dofile(os.getenv("HOME") .. "/.local/share/rex/amber/amber.lua")
+local amber = dofile("/opt/homebrew/opt/amber-rex/libexec/amber.lua")
 
 amber.setup({
 	plugins = {
@@ -29,9 +29,9 @@ rex.bind("ctrl+a>[", "pane.copy_mode.enter")
 rex.bind("ctrl+a>]", "pane.paste")
 
 -- >>> resh >>>
-dofile("/Users/rfarrer/Library/Application Support/resh/resh.lua")
-rex.exec.start(
-	{ "/Users/rfarrer/Library/Application Support/resh/resh", "service", "start" },
-	{ detach = true, stdout = false, stderr = false }
-)
+-- dofile("/Users/rfarrer/Library/Application Support/resh/resh.lua")
+-- rex.exec.start(
+-- 	{ "/Users/rfarrer/Library/Application Support/resh/resh", "service", "start" },
+-- 	{ detach = true, stdout = false, stderr = false }
+-- )
 -- <<< resh <<<
