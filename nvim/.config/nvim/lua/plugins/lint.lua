@@ -10,7 +10,6 @@ lint.linters_by_ft = {
 	bash = { 'shellcheck' },
 	zsh = { 'shellcheck' },
 	sh = { 'shellcheck' },
-	php = { 'phpcs' },
 }
 
 Util.autocmd({ 'BufReadPost', 'InsertLeave', 'TextChanged' }, {

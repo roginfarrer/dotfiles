@@ -4,10 +4,6 @@
       "rev": "1900f89dc17c603eec29960f57c00bd9ae696495",
       "src": "https://github.com/antoinemadec/FixCursorHold.nvim"
     },
-    "agentic.nvim": {
-      "rev": "f0bef086b3ed6121d9a18a5a820d071c69f2f0f5",
-      "src": "https://github.com/carlos-algms/agentic.nvim"
-    },
     "atlas.nvim": {
       "rev": "dd8bf80e71c2a146633ce52d737fe97afca8cf6e",
       "src": "https://github.com/emrearmagan/atlas.nvim"
@@ -61,10 +57,6 @@
       "rev": "f2634758455cfa52a8acea6f142dcd6271a1bf57",
       "src": "https://github.com/monaqa/dial.nvim"
     },
-    "diffbandit.nvim": {
-      "rev": "cb6ba17cb79ba26b1e4b1b8866583824f88aafb2",
-      "src": "https://github.com/CoreyKaylor/diffbandit.nvim"
-    },
     "diffview-plus.nvim": {
       "rev": "fae72d6c981075dce2e0f946f002382ce0cb44e1",
       "src": "https://github.com/dlyongemallo/diffview-plus.nvim"
@@ -84,10 +76,6 @@
     "gitsigns.nvim": {
       "rev": "1e9d0fbfe7ff848bc402d2c2e2854fb4eff2dce7",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
-    },
-    "herdr-splits.nvim": {
-      "rev": "94f30cf4e9ac76ddf185a3acd0977be728fa4106",
-      "src": "https://github.com/lmilojevicc/herdr-splits.nvim"
     },
     "inc-rename.nvim": {
       "rev": "ddff8bd3eccedf043bd73f5bf89cf90d2d6d8105",
@@ -158,9 +146,9 @@
       "src": "https://github.com/TimUntersberger/neogit"
     },
     "neotest": {
-      "rev": "4e2cd42c4252ee9d2435571d9adcdbc1d47931fe",
+      "rev": "e37147bca240d5b790bb61dc7d13cea214897079",
       "src": "https://github.com/nvim-neotest/neotest",
-      "version": "'v5.19.2'"
+      "version": "'v5.19.0'"
     },
     "neotest-jest": {
       "rev": "0e7979d51301dfae5ef839d771bd28cf593fde3f",
@@ -173,6 +161,15 @@
     "nvim-chainsaw": {
       "rev": "c38210b379d5a61b3e1bf918cf787212fa1eedd9",
       "src": "https://github.com/chrisgrieser/nvim-chainsaw"
+    },
+    "nvim-dap": {
+      "rev": "844fb68fb8716fb85e68e133668f4f195ac7aa5f",
+      "src": "https://github.com/mfussenegger/nvim-dap"
+    },
+    "nvim-dap-view": {
+      "rev": "9006e21a7a7fe6e9d9f2543e714f49a829a729d1",
+      "src": "https://github.com/igorlfs/nvim-dap-view",
+      "version": "1.0.0 - 2.0.0"
     },
     "nvim-lint": {
       "rev": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
@@ -203,14 +200,6 @@
       "src": "https://github.com/kevinhwang91/nvim-ufo",
       "version": "'ab3eb124062422d276fae49e0dd63b3ad1062cfc'"
     },
-    "oil-git.nvim": {
-      "rev": "8bab14df0b7db7a62fa75c8978d6181daed2f0a2",
-      "src": "https://github.com/malewicz1337/oil-git.nvim"
-    },
-    "oil.nvim": {
-      "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
-      "src": "https://github.com/stevearc/oil.nvim"
-    },
     "overseer.nvim": {
       "rev": "a93d9f6d6defdac4bcd6d2c8ba988650e42e0a0e",
       "src": "https://github.com/stevearc/overseer.nvim"
@@ -238,10 +227,6 @@
     "seeker.nvim": {
       "rev": "5aa8e1174b11418a1270631b02c4f42ff9620425",
       "src": "https://github.com/2kabhishek/seeker.nvim"
-    },
-    "sidekick.nvim": {
-      "rev": "3d80a47e6375f6d647c9695d3afea6fa1b3275df",
-      "src": "https://github.com/folke/sidekick.nvim"
     },
     "smart-splits-backend-rex": {
       "rev": "13950be0566162a54d8e5225dadf6de2399e2ea4",

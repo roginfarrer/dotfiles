@@ -1,11 +1,13 @@
 vim.schedule(function()
 	vim.pack.add {
 		'https://github.com/stevearc/overseer.nvim',
-		{ src = 'https://github.com/nvim-neotest/neotest', version = 'v5.19.2' },
+		{ src = 'https://github.com/nvim-neotest/neotest', version = 'v5.19.0' },
 		'https://github.com/nvim-neotest/neotest-jest',
 		'https://github.com/nvim-neotest/nvim-nio',
 		'https://github.com/nvim-lua/plenary.nvim',
 		'https://github.com/antoinemadec/FixCursorHold.nvim',
+		Util.gh 'mfussenegger/nvim-dap',
+		{ src = 'https://github.com/igorlfs/nvim-dap-view', version = vim.version.range '1.*' },
 	}
 
 	require('overseer').setup {}

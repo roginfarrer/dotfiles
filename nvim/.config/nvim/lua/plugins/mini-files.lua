@@ -42,5 +42,12 @@ vim.api.nvim_create_autocmd('User', {
 		map_split(buf_id, '<C-s>', 'belowright horizontal')
 		map_split(buf_id, '<C-v>', 'belowright vertical')
 		-- map_split(buf_id, '<C-t>', 'tab')
+		Util.keymap {
+			'<CR>',
+			function()
+				MiniFiles.go_in { close_on_file = true }
+			end,
+			buffer = buf_id,
+		}
 	end,
 })
